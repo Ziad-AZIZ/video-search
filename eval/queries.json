@@ -1,0 +1,264 @@
+[
+ {
+  "requete": "homme avec une veste en jean et un sac à dos noir",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#2"
+  ],
+  "origines": [
+   [
+    2,
+    52
+   ]
+  ]
+ },
+ {
+  "requete": "homme avec un sweat gris clair et une casquette beige",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#63"
+  ],
+  "origines": [
+   [
+    63
+   ]
+  ]
+ },
+ {
+  "requete": "homme avec une chemise à carreaux",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#41"
+  ],
+  "origines": [
+   [
+    41
+   ]
+  ]
+ },
+ {
+  "requete": "homme avec une veste rose et un sac à dos vert",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#34"
+  ],
+  "origines": [
+   [
+    34,
+    69
+   ]
+  ]
+ },
+ {
+  "requete": "femme avec un jean bleu et une veste noire",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#16",
+   "test2#37"
+  ],
+  "origines": [
+   [
+    16
+   ],
+   [
+    37,
+    50
+   ]
+  ]
+ },
+ {
+  "requete": "femme aux cheveux blonds bouclés et manteau noir",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#6"
+  ],
+  "origines": [
+   [
+    6
+   ]
+  ]
+ },
+ {
+  "requete": "femme avec un grand sac marron",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#16",
+   "test2#57",
+   "test2#78"
+  ],
+  "origines": [
+   [
+    16
+   ],
+   [
+    57
+   ],
+   [
+    78
+   ]
+  ]
+ },
+ {
+  "requete": "homme avec un sac vert en bandoulière",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#9"
+  ],
+  "origines": [
+   [
+    9
+   ]
+  ]
+ },
+ {
+  "requete": "homme avec un gilet bleu marine et une chemise blanche",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#68"
+  ],
+  "origines": [
+   [
+    68
+   ]
+  ]
+ },
+ {
+  "requete": "homme chauve habillé en noir avec un sac rouge",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#11",
+   "test2#43"
+  ],
+  "origines": [
+   [
+    11
+   ],
+   [
+    43
+   ]
+  ]
+ },
+ {
+  "requete": "personne avec un sac à dos noir",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#2",
+   "test2#3",
+   "test2#11",
+   "test2#13",
+   "test2#22",
+   "test2#26",
+   "test2#32",
+   "test2#47",
+   "test2#54",
+   "test2#59"
+  ],
+  "origines": [
+   [
+    2,
+    52
+   ],
+   [
+    3
+   ],
+   [
+    11
+   ],
+   [
+    13
+   ],
+   [
+    2,
+    22
+   ],
+   [
+    26
+   ],
+   [
+    32
+   ],
+   [
+    47
+   ],
+   [
+    54
+   ],
+   [
+    59
+   ]
+  ]
+ },
+ {
+  "requete": "homme en costume sombre",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#59"
+  ],
+  "origines": [
+   [
+    59
+   ]
+  ]
+ },
+ {
+  "requete": "femme aux longs cheveux bruns",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#7",
+   "test2#12",
+   "test2#28",
+   "test2#38",
+   "test2#51",
+   "test2#57",
+   "test2#78"
+  ],
+  "origines": [
+   [
+    7
+   ],
+   [
+    12
+   ],
+   [
+    28
+   ],
+   [
+    38
+   ],
+   [
+    51
+   ],
+   [
+    57
+   ],
+   [
+    78
+   ]
+  ]
+ },
+ {
+  "requete": "personne avec un casque audio",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#57"
+  ],
+  "origines": [
+   [
+    57
+   ]
+  ]
+ },
+ {
+  "requete": "personne avec un pantalon kaki",
+  "video": "test2.mp4",
+  "personnes": [
+   "test2#2"
+  ],
+  "origines": [
+   [
+    2,
+    52
+   ]
+  ]
+ }
+]

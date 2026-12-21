@@ -1,0 +1,17 @@
+# BoT-SORT + ré-identification (ReID) — réglages du projet
+# Basé sur ultralytics/cfg/trackers/botsort.yaml. Changements commentés "PROJET".
+
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 60          # PROJET : 30 -> 60 images traitées (~6 s à 10 img/s) avant d'oublier une personne perdue
+match_thresh: 0.8
+fuse_score: True
+
+gmc_method: none          # PROJET : pas de compensation du mouvement de caméra (caméra quasi fixe, et plus rapide)
+
+proximity_thresh: 0.3     # PROJET : 0.5 -> 0.3 : l'apparence est aussi utilisée quand la position a un peu dérivé
+appearance_thresh: 0.8
+with_reid: True           # PROJET : on active la ré-identification par l'apparence
+model: auto               # utilise les caractéristiques internes de YOLO (pas de modèle en plus)

@@ -1,0 +1,9 @@
+# environnement
+.venv/
+__pycache__/
+*.pyc
+# données (vidéos, images découpées, base, extraits) : trop lourdes pour Git
+data/
+data_sans_fusion/
+# modèles téléchargés automatiquement
+*.pt

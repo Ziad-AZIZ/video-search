@@ -1,0 +1,11 @@
+# PyTorch CPU (installer d'abord) :
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+ultralytics>=8.4
+opencv-python>=4.10
+lap
+numpy
+pillow
+sentence-transformers>=3.0
+qdrant-client>=1.10
+streamlit>=1.40
+imageio-ffmpeg

@@ -1,0 +1,121 @@
+variante,requete,rang_1re_bonne,top5
+avec fusion | meilleure image | requête seule,homme avec une veste en jean et un sac à dos noir,3,32 26 2 39 63
+avec fusion | meilleure image | requête seule,homme avec un sweat gris clair et une casquette beige,1,63 47 3 26 59
+avec fusion | meilleure image | requête seule,homme avec une chemise à carreaux,5,63 47 9 3 41
+avec fusion | meilleure image | requête seule,homme avec une veste rose et un sac à dos vert,1,34 9 51 47 57
+avec fusion | meilleure image | requête seule,femme avec un jean bleu et une veste noire,1,16 32 39 78 11
+avec fusion | meilleure image | requête seule,femme aux cheveux blonds bouclés et manteau noir,1,6 16 57 78 32
+avec fusion | meilleure image | requête seule,femme avec un grand sac marron,1,78 57 7 9 39
+avec fusion | meilleure image | requête seule,homme avec un sac vert en bandoulière,1,9 7 57 78 47
+avec fusion | meilleure image | requête seule,homme avec un gilet bleu marine et une chemise blanche,2,63 68 2 3 59
+avec fusion | meilleure image | requête seule,homme chauve habillé en noir avec un sac rouge,1,43 11 22 32 51
+avec fusion | meilleure image | requête seule,personne avec un sac à dos noir,3,78 9 32 43 39
+avec fusion | meilleure image | requête seule,homme en costume sombre,9,26 32 4 43 39
+avec fusion | meilleure image | requête seule,femme aux longs cheveux bruns,3,6 16 38 5 57
+avec fusion | meilleure image | requête seule,personne avec un casque audio,3,26 7 57 63 47
+avec fusion | meilleure image | requête seule,personne avec un pantalon kaki,3,59 5 2 38 47
+avec fusion | meilleure image | requête enrichie,homme avec une veste en jean et un sac à dos noir,6,26 32 63 11 37
+avec fusion | meilleure image | requête enrichie,homme avec un sweat gris clair et une casquette beige,1,63 3 47 59 26
+avec fusion | meilleure image | requête enrichie,homme avec une chemise à carreaux,6,63 3 22 47 26
+avec fusion | meilleure image | requête enrichie,homme avec une veste rose et un sac à dos vert,1,34 9 51 11 57
+avec fusion | meilleure image | requête enrichie,femme avec un jean bleu et une veste noire,1,16 78 32 11 13
+avec fusion | meilleure image | requête enrichie,femme aux cheveux blonds bouclés et manteau noir,1,6 16 78 57 32
+avec fusion | meilleure image | requête enrichie,femme avec un grand sac marron,1,78 57 7 16 39
+avec fusion | meilleure image | requête enrichie,homme avec un sac vert en bandoulière,1,9 7 78 57 43
+avec fusion | meilleure image | requête enrichie,homme avec un gilet bleu marine et une chemise blanche,2,63 68 59 3 2
+avec fusion | meilleure image | requête enrichie,homme chauve habillé en noir avec un sac rouge,1,43 11 22 32 51
+avec fusion | meilleure image | requête enrichie,personne avec un sac à dos noir,5,78 43 9 57 26
+avec fusion | meilleure image | requête enrichie,homme en costume sombre,5,32 4 26 43 59
+avec fusion | meilleure image | requête enrichie,femme aux longs cheveux bruns,2,16 38 6 78 5
+avec fusion | meilleure image | requête enrichie,personne avec un casque audio,4,63 26 11 57 54
+avec fusion | meilleure image | requête enrichie,personne avec un pantalon kaki,1,2 59 63 9 13
+avec fusion | vecteur moyen | requête seule,homme avec une veste en jean et un sac à dos noir,13,32 26 63 37 39
+avec fusion | vecteur moyen | requête seule,homme avec un sweat gris clair et une casquette beige,2,47 63 1 26 3
+avec fusion | vecteur moyen | requête seule,homme avec une chemise à carreaux,6,63 7 47 3 13
+avec fusion | vecteur moyen | requête seule,homme avec une veste rose et un sac à dos vert,1,34 51 7 57 9
+avec fusion | vecteur moyen | requête seule,femme avec un jean bleu et une veste noire,1,16 32 78 11 13
+avec fusion | vecteur moyen | requête seule,femme aux cheveux blonds bouclés et manteau noir,1,6 16 5 78 57
+avec fusion | vecteur moyen | requête seule,femme avec un grand sac marron,1,78 57 16 5 32
+avec fusion | vecteur moyen | requête seule,homme avec un sac vert en bandoulière,1,9 7 57 32 43
+avec fusion | vecteur moyen | requête seule,homme avec un gilet bleu marine et une chemise blanche,2,63 68 3 47 2
+avec fusion | vecteur moyen | requête seule,homme chauve habillé en noir avec un sac rouge,1,43 51 11 32 12
+avec fusion | vecteur moyen | requête seule,personne avec un sac à dos noir,1,32 78 43 57 26
+avec fusion | vecteur moyen | requête seule,homme en costume sombre,13,26 32 43 3 13
+avec fusion | vecteur moyen | requête seule,femme aux longs cheveux bruns,4,16 6 5 38 78
+avec fusion | vecteur moyen | requête seule,personne avec un casque audio,6,7 26 63 11 32
+avec fusion | vecteur moyen | requête seule,personne avec un pantalon kaki,14,5 9 32 59 13
+avec fusion | vecteur moyen | requête enrichie,homme avec une veste en jean et un sac à dos noir,17,32 26 63 11 37
+avec fusion | vecteur moyen | requête enrichie,homme avec un sweat gris clair et une casquette beige,1,63 47 1 26 59
+avec fusion | vecteur moyen | requête enrichie,homme avec une chemise à carreaux,9,63 7 47 3 11
+avec fusion | vecteur moyen | requête enrichie,homme avec une veste rose et un sac à dos vert,1,34 51 43 7 57
+avec fusion | vecteur moyen | requête enrichie,femme avec un jean bleu et une veste noire,1,16 32 78 11 6
+avec fusion | vecteur moyen | requête enrichie,femme aux cheveux blonds bouclés et manteau noir,1,6 16 78 5 57
+avec fusion | vecteur moyen | requête enrichie,femme avec un grand sac marron,1,78 16 57 5 28
+avec fusion | vecteur moyen | requête enrichie,homme avec un sac vert en bandoulière,2,7 9 57 43 32
+avec fusion | vecteur moyen | requête enrichie,homme avec un gilet bleu marine et une chemise blanche,2,63 68 2 59 3
+avec fusion | vecteur moyen | requête enrichie,homme chauve habillé en noir avec un sac rouge,1,43 11 51 32 12
+avec fusion | vecteur moyen | requête enrichie,personne avec un sac à dos noir,2,78 32 43 57 26
+avec fusion | vecteur moyen | requête enrichie,homme en costume sombre,7,26 43 4 1 32
+avec fusion | vecteur moyen | requête enrichie,femme aux longs cheveux bruns,2,16 38 6 5 78
+avec fusion | vecteur moyen | requête enrichie,personne avec un casque audio,10,63 11 7 16 32
+avec fusion | vecteur moyen | requête enrichie,personne avec un pantalon kaki,10,5 9 59 32 63
+sans fusion | meilleure image | requête seule,homme avec une veste en jean et un sac à dos noir,1,52 32 26 39 50
+sans fusion | meilleure image | requête seule,homme avec un sweat gris clair et une casquette beige,1,63 47 3 26 59
+sans fusion | meilleure image | requête seule,homme avec une chemise à carreaux,5,63 47 9 3 41
+sans fusion | meilleure image | requête seule,homme avec une veste rose et un sac à dos vert,1,34 69 9 51 47
+sans fusion | meilleure image | requête seule,femme avec un jean bleu et une veste noire,1,16 32 39 78 6
+sans fusion | meilleure image | requête seule,femme aux cheveux blonds bouclés et manteau noir,1,6 16 57 78 32
+sans fusion | meilleure image | requête seule,femme avec un grand sac marron,1,78 57 7 9 39
+sans fusion | meilleure image | requête seule,homme avec un sac vert en bandoulière,1,9 7 57 78 47
+sans fusion | meilleure image | requête seule,homme avec un gilet bleu marine et une chemise blanche,2,63 68 52 3 59
+sans fusion | meilleure image | requête seule,homme chauve habillé en noir avec un sac rouge,1,43 11 34 22 32
+sans fusion | meilleure image | requête seule,personne avec un sac à dos noir,2,78 22 9 32 43
+sans fusion | meilleure image | requête seule,homme en costume sombre,9,26 32 4 43 39
+sans fusion | meilleure image | requête seule,femme aux longs cheveux bruns,2,16 38 6 5 57
+sans fusion | meilleure image | requête seule,personne avec un casque audio,3,26 7 57 63 47
+sans fusion | meilleure image | requête seule,personne avec un pantalon kaki,3,59 5 52 38 47
+sans fusion | meilleure image | requête enrichie,homme avec une veste en jean et un sac à dos noir,4,26 32 50 52 63
+sans fusion | meilleure image | requête enrichie,homme avec un sweat gris clair et une casquette beige,1,63 3 47 59 50
+sans fusion | meilleure image | requête enrichie,homme avec une chemise à carreaux,5,63 3 47 26 41
+sans fusion | meilleure image | requête enrichie,homme avec une veste rose et un sac à dos vert,1,34 69 9 51 11
+sans fusion | meilleure image | requête enrichie,femme avec un jean bleu et une veste noire,1,16 78 32 6 11
+sans fusion | meilleure image | requête enrichie,femme aux cheveux blonds bouclés et manteau noir,1,6 16 78 57 32
+sans fusion | meilleure image | requête enrichie,femme avec un grand sac marron,1,78 57 7 16 6
+sans fusion | meilleure image | requête enrichie,homme avec un sac vert en bandoulière,1,9 7 78 57 43
+sans fusion | meilleure image | requête enrichie,homme avec un gilet bleu marine et une chemise blanche,2,63 68 59 3 52
+sans fusion | meilleure image | requête enrichie,homme chauve habillé en noir avec un sac rouge,1,43 11 34 32 22
+sans fusion | meilleure image | requête enrichie,personne avec un sac à dos noir,3,78 43 22 9 57
+sans fusion | meilleure image | requête enrichie,homme en costume sombre,5,32 4 26 43 59
+sans fusion | meilleure image | requête enrichie,femme aux longs cheveux bruns,2,16 38 78 6 5
+sans fusion | meilleure image | requête enrichie,personne avec un casque audio,4,63 26 11 57 54
+sans fusion | meilleure image | requête enrichie,personne avec un pantalon kaki,1,52 59 63 9 13
+sans fusion | vecteur moyen | requête seule,homme avec une veste en jean et un sac à dos noir,2,32 52 26 50 63
+sans fusion | vecteur moyen | requête seule,homme avec un sweat gris clair et une casquette beige,2,47 63 1 26 3
+sans fusion | vecteur moyen | requête seule,homme avec une chemise à carreaux,8,63 7 47 2 52
+sans fusion | vecteur moyen | requête seule,homme avec une veste rose et un sac à dos vert,1,34 69 51 7 57
+sans fusion | vecteur moyen | requête seule,femme avec un jean bleu et une veste noire,1,16 32 78 6 11
+sans fusion | vecteur moyen | requête seule,femme aux cheveux blonds bouclés et manteau noir,1,6 16 5 78 57
+sans fusion | vecteur moyen | requête seule,femme avec un grand sac marron,1,78 57 16 5 32
+sans fusion | vecteur moyen | requête seule,homme avec un sac vert en bandoulière,1,9 7 57 52 32
+sans fusion | vecteur moyen | requête seule,homme avec un gilet bleu marine et une chemise blanche,2,63 68 2 52 3
+sans fusion | vecteur moyen | requête seule,homme chauve habillé en noir avec un sac rouge,1,43 34 51 11 32
+sans fusion | vecteur moyen | requête seule,personne avec un sac à dos noir,1,32 78 43 57 26
+sans fusion | vecteur moyen | requête seule,homme en costume sombre,14,26 32 43 3 13
+sans fusion | vecteur moyen | requête seule,femme aux longs cheveux bruns,4,16 6 5 38 78
+sans fusion | vecteur moyen | requête seule,personne avec un casque audio,6,7 26 63 11 32
+sans fusion | vecteur moyen | requête seule,personne avec un pantalon kaki,6,5 9 32 59 13
+sans fusion | vecteur moyen | requête enrichie,homme avec une veste en jean et un sac à dos noir,3,32 26 52 50 63
+sans fusion | vecteur moyen | requête enrichie,homme avec un sweat gris clair et une casquette beige,1,63 47 1 26 59
+sans fusion | vecteur moyen | requête enrichie,homme avec une chemise à carreaux,10,63 7 52 47 3
+sans fusion | vecteur moyen | requête enrichie,homme avec une veste rose et un sac à dos vert,1,34 69 51 43 7
+sans fusion | vecteur moyen | requête enrichie,femme avec un jean bleu et une veste noire,1,16 32 78 6 11
+sans fusion | vecteur moyen | requête enrichie,femme aux cheveux blonds bouclés et manteau noir,1,6 16 78 5 57
+sans fusion | vecteur moyen | requête enrichie,femme avec un grand sac marron,1,78 16 57 5 28
+sans fusion | vecteur moyen | requête enrichie,homme avec un sac vert en bandoulière,2,7 9 57 43 32
+sans fusion | vecteur moyen | requête enrichie,homme avec un gilet bleu marine et une chemise blanche,2,63 68 2 52 59
+sans fusion | vecteur moyen | requête enrichie,homme chauve habillé en noir avec un sac rouge,1,43 11 34 51 32
+sans fusion | vecteur moyen | requête enrichie,personne avec un sac à dos noir,2,78 32 43 57 26
+sans fusion | vecteur moyen | requête enrichie,homme en costume sombre,7,26 43 4 1 32
+sans fusion | vecteur moyen | requête enrichie,femme aux longs cheveux bruns,2,16 38 6 5 78
+sans fusion | vecteur moyen | requête enrichie,personne avec un casque audio,10,63 11 7 16 32
+sans fusion | vecteur moyen | requête enrichie,personne avec un pantalon kaki,3,5 9 52 59 32
