@@ -1,11 +1,12 @@
-# PyTorch CPU (installer d'abord) :
-#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-ultralytics>=8.4
-opencv-python>=4.10
-lap
-numpy
-pillow
-sentence-transformers>=3.0
-qdrant-client>=1.10
-streamlit>=1.40
-imageio-ffmpeg
+# Versions exactes testées (Windows 11, Python 3.11.9, CPU).
+# PyTorch CPU, à installer d'abord :
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.4.239
+opencv-python==5.1.0.95
+lap==0.5.14
+numpy==2.4.6
+pillow==13.0.0
+sentence-transformers==6.3.0
+qdrant-client==1.20.1
+streamlit==1.68.0
+imageio-ffmpeg==0.8.2

@@ -71,7 +71,7 @@ Sur la vidéo de test : **35 → 32 personnes**, 4 fusions, toutes vérifiées v
 ```powershell
 py -3.11 -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 ```
 
@@ -110,3 +110,7 @@ trackers/botsort_reid.yaml   (essai BoT-SORT + ReID, moins bon que ByteTrack ici
 - CLIP n'est pas fait pour reconnaître **un individu précis** : la similarité entre deux personnes différentes reste élevée (≈ 0,92) sur une vidéo vue d'en haut.
 - Une personne présente pile à la jonction de deux morceaux de 10 min est comptée deux fois.
 - Perspectives : évaluation sur un benchmark public (CUHK-PEDES, RSTPReid), indexation sur GPU pour les très longues vidéos, Qdrant en mode serveur (Docker), API FastAPI.
+
+## Licence
+
+MIT — voir [LICENSE](LICENSE).
